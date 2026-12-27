@@ -1,0 +1,17 @@
+# Activate with COMPOSE_FILE=compose.yaml:compose.external.yaml in .env.
+# Mount external media and imports while keeping SQLite in the configured data directory.
+services:
+  api:
+    environment:
+      HIKATUBE_STORAGE_ID: ${HIKATUBE_STORAGE_ID:?Set the external storage marker ID in .env}
+    volumes:
+      - type: bind
+        source: ${HIKATUBE_HOST_MEDIA_DIR:?Set the existing external media directory in .env}
+        target: /data/media
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${HIKATUBE_HOST_IMPORTS_DIR:?Set the existing external imports directory in .env}
+        target: /data/imports
+        bind:
+          create_host_path: false

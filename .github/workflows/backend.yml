@@ -1,0 +1,38 @@
+name: Backend
+on:
+  push:
+    paths:
+      - 'backend/**'
+      - 'scripts/**'
+      - 'deploy/**'
+      - 'compose.yaml'
+      - 'compose.external.yaml'
+      - '.env.example'
+      - '.github/workflows/**'
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: backend-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --require-hashes -r backend/requirements-test.lock
+      - run: pip install -e ./backend --no-deps
+      - run: cd backend && python -m pytest -q
+      - run: python scripts/test_operations.py
+      - run: python scripts/test_external_storage.py
+      - run: python scripts/test_mount_external_storage.py
+      - run: python scripts/test_private_access.py
+      - run: python scripts/test_public_access.py
+      - run: python deploy/cloudfront-free/test_prepare.py
+      - run: docker build -t hikatube-backend backend
+      - run: docker run --rm --network none -i hikatube-backend python < scripts/overview_smoke_test.py
+      - run: docker run --rm --network none -i hikatube-backend python < scripts/retention_smoke_test.py

@@ -1,0 +1,6 @@
+// Keep defaults buildable without an account. Add real values to Local.xcconfig.
+GOOGLE_CLIENT_ID = YOUR_IOS_CLIENT_ID.apps.googleusercontent.com
+GOOGLE_REVERSED_CLIENT_ID = app.hikatube.oauth-unconfigured
+HIKATUBE_DEVELOPMENT_TEAM =
+HIKATUBE_DEFAULT_BACKEND_URL =
+#include? "Local.xcconfig"

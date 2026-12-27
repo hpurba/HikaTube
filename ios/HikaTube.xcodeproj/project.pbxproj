@@ -1,0 +1,952 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		004560A893B686AFC720D57A /* APIRequestScopeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A86AFA7EC1457A21602AEDF7 /* APIRequestScopeTests.swift */; };
+		09A2D83A1289760C315F524F /* PlayerFullscreenStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3025441F701F3614826801 /* PlayerFullscreenStateTests.swift */; };
+		10759EB48E746A28DAAACDAF /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = D820470B5884736128626A4F /* GoogleSignInSwift */; };
+		140A771240526932D525E92B /* generated-offline-video.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 70ACBE2858F722226C7C007F /* generated-offline-video.mp4 */; };
+		1581982A2B4A244F20153FAE /* SubscriptionFeedSourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73BE44882FAE408E1869861D /* SubscriptionFeedSourceTests.swift */; };
+		1643488EA0144088C4F8621D /* VideoDestinationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D0A0FDDC7E78BE4CA2E7508 /* VideoDestinationView.swift */; };
+		17543877F92360D7373BA546 /* BrowseFeedSourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2C87E3D7DC96C5EEDD3D91 /* BrowseFeedSourceTests.swift */; };
+		17E90F17854358BE109B86D6 /* OfflineThumbnailTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DF538B97CFB332CEBA4FABF /* OfflineThumbnailTests.swift */; };
+		1BDCC44AEDF247BD4458105F /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C84046B405906943EE72E2 /* LibraryView.swift */; };
+		1C6CBDC9326391ACAA258D7F /* QueueDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAD983244F639DA055C5BADF /* QueueDetailView.swift */; };
+		2095990401EE5FC8A258D2DD /* OfflineLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0916A6B9859EC3237AC7D16D /* OfflineLibraryTests.swift */; };
+		22FF01B78635B90E0A9AABC9 /* CommentsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B142001C283B6EFD0FC026E1 /* CommentsSection.swift */; };
+		25061919497836633F8FBA79 /* PlaybackPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 393F07DFAD0E3A83C4942F26 /* PlaybackPresentation.swift */; };
+		276EC07C5F46DAE38D4331BC /* FeedPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 135F46AF489166D8E9F61C22 /* FeedPreview.swift */; };
+		284FC8DD402D26EAA29868E0 /* HikaTubeCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0593806765C062DB0881CDD1 /* HikaTubeCoreTests.swift */; };
+		2B82AA254E238657A2B3EBCA /* StreamTicketCacheTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214C3C8F2E69C7C9E4CD7C4D /* StreamTicketCacheTests.swift */; };
+		2C3F7B08ECF32B68C0C04056 /* PlayerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B5B1A288DC013F816EF5D1 /* PlayerSession.swift */; };
+		2FFCB08EE116934F9D5A77FB /* RecommendationPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679BFAA57C866E2916A379D9 /* RecommendationPageTests.swift */; };
+		303A962680D4956CC01CCF79 /* PlaybackAcceptanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFD2FF256841A624A0CE5B4E /* PlaybackAcceptanceView.swift */; };
+		32C80FC3E95A36E3DA614180 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B587157EC364ECC2585C0E6F /* FeedView.swift */; };
+		3656BD7DDF91F5EBD4EE3D58 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BD6936E7B409727B90A4C4A /* SettingsView.swift */; };
+		372DD15D43AF65729AB63277 /* PlaybackPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E738F2317A830A7225EE1E0 /* PlaybackPresentationTests.swift */; };
+		37BFB8BD58AA06755332C8D9 /* CommentsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9A61CA63B3850E1BAC512B3 /* CommentsCoordinator.swift */; };
+		380AA087958CF1F55B5EAA52 /* HikaTubeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6048BA3241A4C26DE7E9422C /* HikaTubeCore */; };
+		3C36D46C454C6179126006A4 /* PlayerFullscreenState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A52A150453BD0F6C6FD46DD /* PlayerFullscreenState.swift */; };
+		4662D4093B486AFBE3FF88B7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 55B33C515310F1FFAD7426B4 /* PrivacyInfo.xcprivacy */; };
+		497D8370E58222384F3F8E74 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204328C926E1B2A0A86BE660 /* RootView.swift */; };
+		4ACC2FEF2EFD70425DB22699 /* WatchCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04D183B2DAD119F2F570C8DF /* WatchCoordinatorTests.swift */; };
+		4DC83F2D9F744B49B4415F40 /* PlayerSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6996ACFAA247A4A23962CABF /* PlayerSessionTests.swift */; };
+		55957DEB8507BB464B2614AD /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96D1E6AFAC3B49FF2F2924E5 /* AppModel.swift */; };
+		567E9983F83A1F784A6E1D27 /* HikaTubeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C6BD6DFB6C9EF084B49EDE9 /* HikaTubeApp.swift */; };
+		5FD3566D32F797809BD8BA2D /* NativeFullscreenOwnershipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35A1BD1BF1F8A5945C32BF0 /* NativeFullscreenOwnershipTests.swift */; };
+		653816CDCE7A7B460B978D4B /* OfflineDownloadQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C3D5A724F5221B60F25DA33 /* OfflineDownloadQueueTests.swift */; };
+		66C4B20059E9068BACAC6CF0 /* ChannelCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD6B49CA7455E205D7531BA /* ChannelCoordinatorTests.swift */; };
+		67A87F89F09E46F8DFAC24EC /* QueueOrderingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3ABDDF34FDAF01E07DF500 /* QueueOrderingTests.swift */; };
+		686F2AFC3D1EC24FC11C1DF4 /* WatchCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E838A3086F3CEBF91A8593 /* WatchCoordinator.swift */; };
+		69071415EF4E07E4885239AD /* PlaybackDeliveryRetryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D45A353CECD7A6895C283DF /* PlaybackDeliveryRetryTests.swift */; };
+		76414ADBC4FF233B0E6825B0 /* RecommendationFeedTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F12A0B937CC4F937DDF7476 /* RecommendationFeedTests.swift */; };
+		799A9BE566E5D7FBB52E761A /* FeedPaginationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7722307BEB3C866D7C69CF69 /* FeedPaginationTests.swift */; };
+		811E2A7CE1D50B07CCE9397C /* ChannelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 597707F9F4259231935DD4FB /* ChannelView.swift */; };
+		8123A9FD666CBB44C02E47D2 /* FullscreenInteractionHarness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DF26BF601647AAE6BB31346 /* FullscreenInteractionHarness.swift */; };
+		834CA59DCA4A9C9C1A4D177B /* HikaTubeCore in Frameworks */ = {isa = PBXBuildFile; productRef = E68668B3C3402BBB6D7C531E /* HikaTubeCore */; };
+		8804C8729BA80A37A0593A48 /* OfflineLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED97C008DF7F13ED5287FF03 /* OfflineLibraryView.swift */; };
+		8E870E7475159EE8C9EDEAE9 /* FeedPreviewPlaybackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4823A83EF8717FF796CD8C1B /* FeedPreviewPlaybackTests.swift */; };
+		94820E867E17372648CECA34 /* PlayerMinimizeGestureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2014D79EBCF07C8A0923D7 /* PlayerMinimizeGestureTests.swift */; };
+		96A92502C1D9F321F88B7EF4 /* ChannelSubscriptionScopeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF29B5545ADB47A04953FDEA /* ChannelSubscriptionScopeTests.swift */; };
+		983206F92C765503A7D58DD6 /* FullscreenInteractionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61952B977B69BB2ABCCF52D8 /* FullscreenInteractionTests.swift */; };
+		9C16B887ACFBC4C15A92E6F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A6BC0F96D732143EAF80FC88 /* Assets.xcassets */; };
+		9E8674FE37EBD3D2153F54CE /* PlaybackReporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF871440049BF3FF4F79329A /* PlaybackReporter.swift */; };
+		9EFF93A8F9CCEDB04DD886C5 /* QueueModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F437E145EDA39BA144A4268 /* QueueModelTests.swift */; };
+		A78A0FDC1F349D90F53E9E11 /* CommentsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD94526D9AC9E61E984A5880 /* CommentsTests.swift */; };
+		A82CD98353AD03FF22803076 /* PlaylistSaveScopeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51022321068FC350EABD7C0F /* PlaylistSaveScopeTests.swift */; };
+		AAD189A1EC152F0543A260CC /* CompactVideoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6BF444C29D093C8B15BD6A3 /* CompactVideoRow.swift */; };
+		AC90B246A41707734F1C1B46 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9FB04E03016BA05AF3E6A6E /* APIClient.swift */; };
+		AE372003DE1DB42E7E417B52 /* ChannelModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE75AF56D7CF980ADCA9EFEF /* ChannelModelsTests.swift */; };
+		B20999413CE58B9EE7ED78F1 /* QueueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CE1C1F5384879C6B41D0CB1 /* QueueView.swift */; };
+		B27D6E4E81A99D70B01D0C4F /* PlayerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4523F5EB09837343E99FB8C5 /* PlayerScreen.swift */; };
+		BFE8106087AE2179947DE6C1 /* OfflineLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B7DEE5C35E9A8E48D100EF3 /* OfflineLibrary.swift */; };
+		C07D3DABDDA18AADCCB59FA9 /* PreviewURLTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49E9B5A36D5BB4AC258BC717 /* PreviewURLTests.swift */; };
+		C7B6F7854FA3999DBA1AE0DB /* QueueMenuInteractionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C953A4722D24EA734F849473 /* QueueMenuInteractionTests.swift */; };
+		C8F278DCED770CA06D3AED7E /* ChannelCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C300D7B89FFF439E29FC40D5 /* ChannelCoordinator.swift */; };
+		CBE1C3FAC6110880DBAF7458 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = F713E93990365AA29E165C45 /* Components.swift */; };
+		CF54B75A01DB450ED2FE1574 /* VideoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4EF0B231B16742B0F85B48A /* VideoDetailView.swift */; };
+		DD439415DC681EE39996CE0B /* PlaybackEndpointJumpTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D993390BC45601B9B4150C /* PlaybackEndpointJumpTests.swift */; };
+		E16241DA24CF023873CDAB03 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8287BE67419087C8E2CDB40E /* OverviewView.swift */; };
+		E490C206198E0AE459C39CED /* PlaybackQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B0DD4064EBFAB1FBAABA655 /* PlaybackQueueTests.swift */; };
+		E53DDE7E4F4EC88EFFC1A39D /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9146DF0219C6D8FA4191E26 /* SettingsStore.swift */; };
+		E7F7DDA21C0A28039028A3C1 /* FeedPreviewSelectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 872B9E78FF81C90525C7AE20 /* FeedPreviewSelectionTests.swift */; };
+		EF4B946B94F591103D5ABF54 /* OfflineVideoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5332957679EF41243AD1CC3B /* OfflineVideoTests.swift */; };
+		F002506735C53BC318C679CD /* FeedLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A45A3E97603295BEDDC3B4 /* FeedLoader.swift */; };
+		F0B7AE9B310088FD8DEFBDCB /* PublishedTimeFormatTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E0AB68CD5646A0E43F76D9 /* PublishedTimeFormatTests.swift */; };
+		F13C7BB2E9834C6257CE0E82 /* WatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4787034827D4513DD77A40D4 /* WatchView.swift */; };
+		F1DE64FC606104341829F095 /* QueueMenuInteractionHarness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0E86110991D5193CF1D370 /* QueueMenuInteractionHarness.swift */; };
+		F53A07C1C0DAAA57876F8690 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 30C5E9E63B3804E4793CAB22 /* GoogleSignIn */; };
+		F546255C9B8B403234097306 /* GoogleAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3E3642CFE7CFCD7863712D /* GoogleAccount.swift */; };
+		F9CF24B92F0D7A7D6F1D2DB6 /* PlaybackOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE547E080659DD3B7D77F7A5 /* PlaybackOverlay.swift */; };
+		FA9EBE03CEB5B53C41539015 /* NativeFullscreenContinuityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3798E77506DED63FC41AEB24 /* NativeFullscreenContinuityTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0C1D21C15AC38AF385DCA94E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89C80F33872B54438319FCA9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07223570B82745FC4AA33B4C;
+			remoteInfo = HikaTube;
+		};
+		A5395209D852784AA0DEC158 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89C80F33872B54438319FCA9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07223570B82745FC4AA33B4C;
+			remoteInfo = HikaTube;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04D183B2DAD119F2F570C8DF /* WatchCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchCoordinatorTests.swift; sourceTree = "<group>"; };
+		0593806765C062DB0881CDD1 /* HikaTubeCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HikaTubeCoreTests.swift; sourceTree = "<group>"; };
+		0916A6B9859EC3237AC7D16D /* OfflineLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineLibraryTests.swift; sourceTree = "<group>"; };
+		0A3ABDDF34FDAF01E07DF500 /* QueueOrderingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueOrderingTests.swift; sourceTree = "<group>"; };
+		135F46AF489166D8E9F61C22 /* FeedPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedPreview.swift; sourceTree = "<group>"; };
+		19E838A3086F3CEBF91A8593 /* WatchCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchCoordinator.swift; sourceTree = "<group>"; };
+		1B2014D79EBCF07C8A0923D7 /* PlayerMinimizeGestureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerMinimizeGestureTests.swift; sourceTree = "<group>"; };
+		1DF26BF601647AAE6BB31346 /* FullscreenInteractionHarness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullscreenInteractionHarness.swift; sourceTree = "<group>"; };
+		204328C926E1B2A0A86BE660 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		214C3C8F2E69C7C9E4CD7C4D /* StreamTicketCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamTicketCacheTests.swift; sourceTree = "<group>"; };
+		2E738F2317A830A7225EE1E0 /* PlaybackPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackPresentationTests.swift; sourceTree = "<group>"; };
+		3798E77506DED63FC41AEB24 /* NativeFullscreenContinuityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeFullscreenContinuityTests.swift; sourceTree = "<group>"; };
+		393F07DFAD0E3A83C4942F26 /* PlaybackPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackPresentation.swift; sourceTree = "<group>"; };
+		4523F5EB09837343E99FB8C5 /* PlayerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerScreen.swift; sourceTree = "<group>"; };
+		4787034827D4513DD77A40D4 /* WatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchView.swift; sourceTree = "<group>"; };
+		4823A83EF8717FF796CD8C1B /* FeedPreviewPlaybackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedPreviewPlaybackTests.swift; sourceTree = "<group>"; };
+		49E9B5A36D5BB4AC258BC717 /* PreviewURLTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewURLTests.swift; sourceTree = "<group>"; };
+		4BD6936E7B409727B90A4C4A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		51022321068FC350EABD7C0F /* PlaylistSaveScopeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistSaveScopeTests.swift; sourceTree = "<group>"; };
+		528F6398B89B673154B2D108 /* ios */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ios; path = .; sourceTree = SOURCE_ROOT; };
+		5332957679EF41243AD1CC3B /* OfflineVideoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineVideoTests.swift; sourceTree = "<group>"; };
+		55B33C515310F1FFAD7426B4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		597707F9F4259231935DD4FB /* ChannelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelView.swift; sourceTree = "<group>"; };
+		59B5B1A288DC013F816EF5D1 /* PlayerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerSession.swift; sourceTree = "<group>"; };
+		5B7DEE5C35E9A8E48D100EF3 /* OfflineLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineLibrary.swift; sourceTree = "<group>"; };
+		5C6BD6DFB6C9EF084B49EDE9 /* HikaTubeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HikaTubeApp.swift; sourceTree = "<group>"; };
+		5DF538B97CFB332CEBA4FABF /* OfflineThumbnailTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineThumbnailTests.swift; sourceTree = "<group>"; };
+		5F12A0B937CC4F937DDF7476 /* RecommendationFeedTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationFeedTests.swift; sourceTree = "<group>"; };
+		61952B977B69BB2ABCCF52D8 /* FullscreenInteractionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullscreenInteractionTests.swift; sourceTree = "<group>"; };
+		67191078252D98DC071ED420 /* HikaTubeUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HikaTubeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		679BFAA57C866E2916A379D9 /* RecommendationPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationPageTests.swift; sourceTree = "<group>"; };
+		6996ACFAA247A4A23962CABF /* PlayerSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerSessionTests.swift; sourceTree = "<group>"; };
+		69BF74D5069E30FC07767145 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		6A52A150453BD0F6C6FD46DD /* PlayerFullscreenState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerFullscreenState.swift; sourceTree = "<group>"; };
+		6B0DD4064EBFAB1FBAABA655 /* PlaybackQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackQueueTests.swift; sourceTree = "<group>"; };
+		6CE1C1F5384879C6B41D0CB1 /* QueueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueView.swift; sourceTree = "<group>"; };
+		6D0A0FDDC7E78BE4CA2E7508 /* VideoDestinationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoDestinationView.swift; sourceTree = "<group>"; };
+		70ACBE2858F722226C7C007F /* generated-offline-video.mp4 */ = {isa = PBXFileReference; path = "generated-offline-video.mp4"; sourceTree = "<group>"; };
+		73BE44882FAE408E1869861D /* SubscriptionFeedSourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionFeedSourceTests.swift; sourceTree = "<group>"; };
+		73D993390BC45601B9B4150C /* PlaybackEndpointJumpTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackEndpointJumpTests.swift; sourceTree = "<group>"; };
+		7722307BEB3C866D7C69CF69 /* FeedPaginationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedPaginationTests.swift; sourceTree = "<group>"; };
+		7D0E86110991D5193CF1D370 /* QueueMenuInteractionHarness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueMenuInteractionHarness.swift; sourceTree = "<group>"; };
+		7E3E3642CFE7CFCD7863712D /* GoogleAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAccount.swift; sourceTree = "<group>"; };
+		8287BE67419087C8E2CDB40E /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		872B9E78FF81C90525C7AE20 /* FeedPreviewSelectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedPreviewSelectionTests.swift; sourceTree = "<group>"; };
+		8C3D5A724F5221B60F25DA33 /* OfflineDownloadQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineDownloadQueueTests.swift; sourceTree = "<group>"; };
+		929F6811C6486955CFCA7C24 /* HikaTube.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HikaTube.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		96D1E6AFAC3B49FF2F2924E5 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		9C2C87E3D7DC96C5EEDD3D91 /* BrowseFeedSourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseFeedSourceTests.swift; sourceTree = "<group>"; };
+		9D45A353CECD7A6895C283DF /* PlaybackDeliveryRetryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackDeliveryRetryTests.swift; sourceTree = "<group>"; };
+		9EE08E77B538A37AC1DF6962 /* HikaTubeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HikaTubeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F437E145EDA39BA144A4268 /* QueueModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueModelTests.swift; sourceTree = "<group>"; };
+		A0A45A3E97603295BEDDC3B4 /* FeedLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedLoader.swift; sourceTree = "<group>"; };
+		A6BC0F96D732143EAF80FC88 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A86AFA7EC1457A21602AEDF7 /* APIRequestScopeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIRequestScopeTests.swift; sourceTree = "<group>"; };
+		A9A61CA63B3850E1BAC512B3 /* CommentsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsCoordinator.swift; sourceTree = "<group>"; };
+		AF29B5545ADB47A04953FDEA /* ChannelSubscriptionScopeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelSubscriptionScopeTests.swift; sourceTree = "<group>"; };
+		B142001C283B6EFD0FC026E1 /* CommentsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsSection.swift; sourceTree = "<group>"; };
+		B587157EC364ECC2585C0E6F /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		BAD983244F639DA055C5BADF /* QueueDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueDetailView.swift; sourceTree = "<group>"; };
+		BC3025441F701F3614826801 /* PlayerFullscreenStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerFullscreenStateTests.swift; sourceTree = "<group>"; };
+		C300D7B89FFF439E29FC40D5 /* ChannelCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelCoordinator.swift; sourceTree = "<group>"; };
+		C9146DF0219C6D8FA4191E26 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		C953A4722D24EA734F849473 /* QueueMenuInteractionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueMenuInteractionTests.swift; sourceTree = "<group>"; };
+		CD94526D9AC9E61E984A5880 /* CommentsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommentsTests.swift; sourceTree = "<group>"; };
+		D6BF444C29D093C8B15BD6A3 /* CompactVideoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompactVideoRow.swift; sourceTree = "<group>"; };
+		D9FB04E03016BA05AF3E6A6E /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		DE75AF56D7CF980ADCA9EFEF /* ChannelModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelModelsTests.swift; sourceTree = "<group>"; };
+		DF871440049BF3FF4F79329A /* PlaybackReporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackReporter.swift; sourceTree = "<group>"; };
+		E2E0AB68CD5646A0E43F76D9 /* PublishedTimeFormatTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublishedTimeFormatTests.swift; sourceTree = "<group>"; };
+		E35A1BD1BF1F8A5945C32BF0 /* NativeFullscreenOwnershipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeFullscreenOwnershipTests.swift; sourceTree = "<group>"; };
+		E4EF0B231B16742B0F85B48A /* VideoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoDetailView.swift; sourceTree = "<group>"; };
+		ED97C008DF7F13ED5287FF03 /* OfflineLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineLibraryView.swift; sourceTree = "<group>"; };
+		F4C84046B405906943EE72E2 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		F713E93990365AA29E165C45 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FDD6B49CA7455E205D7531BA /* ChannelCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelCoordinatorTests.swift; sourceTree = "<group>"; };
+		FE547E080659DD3B7D77F7A5 /* PlaybackOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackOverlay.swift; sourceTree = "<group>"; };
+		FFD2FF256841A624A0CE5B4E /* PlaybackAcceptanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackAcceptanceView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4168D6AAFBDF85D05A143810 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				834CA59DCA4A9C9C1A4D177B /* HikaTubeCore in Frameworks */,
+				F53A07C1C0DAAA57876F8690 /* GoogleSignIn in Frameworks */,
+				10759EB48E746A28DAAACDAF /* GoogleSignInSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C65DD4BCC0D26A28E7772290 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				380AA087958CF1F55B5EAA52 /* HikaTubeCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		093B59E24D9BD7DD8F623C77 = {
+			isa = PBXGroup;
+			children = (
+				91056507ED641D1BEAFDA0D5 /* Config */,
+				3224BAD22B68FCB2D1817DE5 /* HikaTube */,
+				1ACC941B33585402FC334A17 /* Packages */,
+				CC38F60A8768280E25EAE5A3 /* Tests */,
+				D73374C1D98D8841DD354248 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		09E4A3B337350AEF79FFD4F7 /* HikaTubeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				61952B977B69BB2ABCCF52D8 /* FullscreenInteractionTests.swift */,
+				C953A4722D24EA734F849473 /* QueueMenuInteractionTests.swift */,
+			);
+			path = HikaTubeUITests;
+			sourceTree = "<group>";
+		};
+		1246A10A025094662BC5ECFE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C300D7B89FFF439E29FC40D5 /* ChannelCoordinator.swift */,
+				597707F9F4259231935DD4FB /* ChannelView.swift */,
+				A9A61CA63B3850E1BAC512B3 /* CommentsCoordinator.swift */,
+				B142001C283B6EFD0FC026E1 /* CommentsSection.swift */,
+				D6BF444C29D093C8B15BD6A3 /* CompactVideoRow.swift */,
+				F713E93990365AA29E165C45 /* Components.swift */,
+				135F46AF489166D8E9F61C22 /* FeedPreview.swift */,
+				B587157EC364ECC2585C0E6F /* FeedView.swift */,
+				F4C84046B405906943EE72E2 /* LibraryView.swift */,
+				ED97C008DF7F13ED5287FF03 /* OfflineLibraryView.swift */,
+				8287BE67419087C8E2CDB40E /* OverviewView.swift */,
+				FE547E080659DD3B7D77F7A5 /* PlaybackOverlay.swift */,
+				393F07DFAD0E3A83C4942F26 /* PlaybackPresentation.swift */,
+				4523F5EB09837343E99FB8C5 /* PlayerScreen.swift */,
+				BAD983244F639DA055C5BADF /* QueueDetailView.swift */,
+				6CE1C1F5384879C6B41D0CB1 /* QueueView.swift */,
+				204328C926E1B2A0A86BE660 /* RootView.swift */,
+				4BD6936E7B409727B90A4C4A /* SettingsView.swift */,
+				6D0A0FDDC7E78BE4CA2E7508 /* VideoDestinationView.swift */,
+				E4EF0B231B16742B0F85B48A /* VideoDetailView.swift */,
+				19E838A3086F3CEBF91A8593 /* WatchCoordinator.swift */,
+				4787034827D4513DD77A40D4 /* WatchView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1ACC941B33585402FC334A17 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				528F6398B89B673154B2D108 /* ios */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		1F0E85E9B07549A1A22E01E4 /* HikaTubeCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				9C2C87E3D7DC96C5EEDD3D91 /* BrowseFeedSourceTests.swift */,
+				DE75AF56D7CF980ADCA9EFEF /* ChannelModelsTests.swift */,
+				7722307BEB3C866D7C69CF69 /* FeedPaginationTests.swift */,
+				872B9E78FF81C90525C7AE20 /* FeedPreviewSelectionTests.swift */,
+				0593806765C062DB0881CDD1 /* HikaTubeCoreTests.swift */,
+				5332957679EF41243AD1CC3B /* OfflineVideoTests.swift */,
+				9D45A353CECD7A6895C283DF /* PlaybackDeliveryRetryTests.swift */,
+				73D993390BC45601B9B4150C /* PlaybackEndpointJumpTests.swift */,
+				6B0DD4064EBFAB1FBAABA655 /* PlaybackQueueTests.swift */,
+				E2E0AB68CD5646A0E43F76D9 /* PublishedTimeFormatTests.swift */,
+				0A3ABDDF34FDAF01E07DF500 /* QueueOrderingTests.swift */,
+				679BFAA57C866E2916A379D9 /* RecommendationPageTests.swift */,
+				214C3C8F2E69C7C9E4CD7C4D /* StreamTicketCacheTests.swift */,
+				73BE44882FAE408E1869861D /* SubscriptionFeedSourceTests.swift */,
+			);
+			path = HikaTubeCoreTests;
+			sourceTree = "<group>";
+		};
+		3224BAD22B68FCB2D1817DE5 /* HikaTube */ = {
+			isa = PBXGroup;
+			children = (
+				5C6BD6DFB6C9EF084B49EDE9 /* HikaTubeApp.swift */,
+				730471C02E391FBEA83FECF4 /* Core */,
+				9BB71EA61CA1EBFA0ABE857B /* Resources */,
+				1246A10A025094662BC5ECFE /* Views */,
+			);
+			path = HikaTube;
+			sourceTree = "<group>";
+		};
+		730471C02E391FBEA83FECF4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D9FB04E03016BA05AF3E6A6E /* APIClient.swift */,
+				96D1E6AFAC3B49FF2F2924E5 /* AppModel.swift */,
+				A0A45A3E97603295BEDDC3B4 /* FeedLoader.swift */,
+				1DF26BF601647AAE6BB31346 /* FullscreenInteractionHarness.swift */,
+				7E3E3642CFE7CFCD7863712D /* GoogleAccount.swift */,
+				5B7DEE5C35E9A8E48D100EF3 /* OfflineLibrary.swift */,
+				FFD2FF256841A624A0CE5B4E /* PlaybackAcceptanceView.swift */,
+				DF871440049BF3FF4F79329A /* PlaybackReporter.swift */,
+				6A52A150453BD0F6C6FD46DD /* PlayerFullscreenState.swift */,
+				59B5B1A288DC013F816EF5D1 /* PlayerSession.swift */,
+				7D0E86110991D5193CF1D370 /* QueueMenuInteractionHarness.swift */,
+				C9146DF0219C6D8FA4191E26 /* SettingsStore.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		91056507ED641D1BEAFDA0D5 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				69BF74D5069E30FC07767145 /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		9BB71EA61CA1EBFA0ABE857B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A6BC0F96D732143EAF80FC88 /* Assets.xcassets */,
+				55B33C515310F1FFAD7426B4 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A2686227F79444DC173D5052 /* HikaTubePlayerTests */ = {
+			isa = PBXGroup;
+			children = (
+				A86AFA7EC1457A21602AEDF7 /* APIRequestScopeTests.swift */,
+				FDD6B49CA7455E205D7531BA /* ChannelCoordinatorTests.swift */,
+				AF29B5545ADB47A04953FDEA /* ChannelSubscriptionScopeTests.swift */,
+				CD94526D9AC9E61E984A5880 /* CommentsTests.swift */,
+				4823A83EF8717FF796CD8C1B /* FeedPreviewPlaybackTests.swift */,
+				3798E77506DED63FC41AEB24 /* NativeFullscreenContinuityTests.swift */,
+				E35A1BD1BF1F8A5945C32BF0 /* NativeFullscreenOwnershipTests.swift */,
+				8C3D5A724F5221B60F25DA33 /* OfflineDownloadQueueTests.swift */,
+				0916A6B9859EC3237AC7D16D /* OfflineLibraryTests.swift */,
+				5DF538B97CFB332CEBA4FABF /* OfflineThumbnailTests.swift */,
+				2E738F2317A830A7225EE1E0 /* PlaybackPresentationTests.swift */,
+				BC3025441F701F3614826801 /* PlayerFullscreenStateTests.swift */,
+				1B2014D79EBCF07C8A0923D7 /* PlayerMinimizeGestureTests.swift */,
+				6996ACFAA247A4A23962CABF /* PlayerSessionTests.swift */,
+				51022321068FC350EABD7C0F /* PlaylistSaveScopeTests.swift */,
+				49E9B5A36D5BB4AC258BC717 /* PreviewURLTests.swift */,
+				9F437E145EDA39BA144A4268 /* QueueModelTests.swift */,
+				5F12A0B937CC4F937DDF7476 /* RecommendationFeedTests.swift */,
+				04D183B2DAD119F2F570C8DF /* WatchCoordinatorTests.swift */,
+				FCEFC881A289AEE83C4AA4FD /* Fixtures */,
+			);
+			path = HikaTubePlayerTests;
+			sourceTree = "<group>";
+		};
+		CC38F60A8768280E25EAE5A3 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				1F0E85E9B07549A1A22E01E4 /* HikaTubeCoreTests */,
+				A2686227F79444DC173D5052 /* HikaTubePlayerTests */,
+				09E4A3B337350AEF79FFD4F7 /* HikaTubeUITests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		D73374C1D98D8841DD354248 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				929F6811C6486955CFCA7C24 /* HikaTube.app */,
+				9EE08E77B538A37AC1DF6962 /* HikaTubeTests.xctest */,
+				67191078252D98DC071ED420 /* HikaTubeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FCEFC881A289AEE83C4AA4FD /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				70ACBE2858F722226C7C007F /* generated-offline-video.mp4 */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		07223570B82745FC4AA33B4C /* HikaTube */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07B601DA8F457D80E34ABD4D /* Build configuration list for PBXNativeTarget "HikaTube" */;
+			buildPhases = (
+				16A79D2F4ED6B2F26E08D1CD /* Sources */,
+				6ACD017BD91AFE3BBBA9E08D /* Resources */,
+				4168D6AAFBDF85D05A143810 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HikaTube;
+			packageProductDependencies = (
+				E68668B3C3402BBB6D7C531E /* HikaTubeCore */,
+				30C5E9E63B3804E4793CAB22 /* GoogleSignIn */,
+				D820470B5884736128626A4F /* GoogleSignInSwift */,
+			);
+			productName = HikaTube;
+			productReference = 929F6811C6486955CFCA7C24 /* HikaTube.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1E104376241106A2D30A5588 /* HikaTubeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 134B59CE5DA96FEA85F94ECB /* Build configuration list for PBXNativeTarget "HikaTubeUITests" */;
+			buildPhases = (
+				1B945DE59525945CAEBE56C8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4542FD2AD65800391FD9B0CE /* PBXTargetDependency */,
+			);
+			name = HikaTubeUITests;
+			packageProductDependencies = (
+			);
+			productName = HikaTubeUITests;
+			productReference = 67191078252D98DC071ED420 /* HikaTubeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6636EC61450086D263B81B74 /* HikaTubeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 58C96DD9968DB5B078AB586B /* Build configuration list for PBXNativeTarget "HikaTubeTests" */;
+			buildPhases = (
+				7280A30D5BFBFF573D8C33C8 /* Sources */,
+				27DB5590D6ECD269C97E6C28 /* Resources */,
+				C65DD4BCC0D26A28E7772290 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FDA4356724D171F84A48255D /* PBXTargetDependency */,
+			);
+			name = HikaTubeTests;
+			packageProductDependencies = (
+				6048BA3241A4C26DE7E9422C /* HikaTubeCore */,
+			);
+			productName = HikaTubeTests;
+			productReference = 9EE08E77B538A37AC1DF6962 /* HikaTubeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89C80F33872B54438319FCA9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					07223570B82745FC4AA33B4C = {
+						DevelopmentTeam = "$(HIKATUBE_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+					1E104376241106A2D30A5588 = {
+						DevelopmentTeam = "$(HIKATUBE_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 07223570B82745FC4AA33B4C;
+					};
+					6636EC61450086D263B81B74 = {
+						DevelopmentTeam = "$(HIKATUBE_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1F6B4B1C37B33022F35969F4 /* Build configuration list for PBXProject "HikaTube" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 093B59E24D9BD7DD8F623C77;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				918458A550574DBA6D66F028 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				307072616A39F08ABECB8850 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D73374C1D98D8841DD354248 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				07223570B82745FC4AA33B4C /* HikaTube */,
+				6636EC61450086D263B81B74 /* HikaTubeTests */,
+				1E104376241106A2D30A5588 /* HikaTubeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		27DB5590D6ECD269C97E6C28 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				140A771240526932D525E92B /* generated-offline-video.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6ACD017BD91AFE3BBBA9E08D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C16B887ACFBC4C15A92E6F8 /* Assets.xcassets in Resources */,
+				4662D4093B486AFBE3FF88B7 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		16A79D2F4ED6B2F26E08D1CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC90B246A41707734F1C1B46 /* APIClient.swift in Sources */,
+				55957DEB8507BB464B2614AD /* AppModel.swift in Sources */,
+				C8F278DCED770CA06D3AED7E /* ChannelCoordinator.swift in Sources */,
+				811E2A7CE1D50B07CCE9397C /* ChannelView.swift in Sources */,
+				37BFB8BD58AA06755332C8D9 /* CommentsCoordinator.swift in Sources */,
+				22FF01B78635B90E0A9AABC9 /* CommentsSection.swift in Sources */,
+				AAD189A1EC152F0543A260CC /* CompactVideoRow.swift in Sources */,
+				CBE1C3FAC6110880DBAF7458 /* Components.swift in Sources */,
+				F002506735C53BC318C679CD /* FeedLoader.swift in Sources */,
+				276EC07C5F46DAE38D4331BC /* FeedPreview.swift in Sources */,
+				32C80FC3E95A36E3DA614180 /* FeedView.swift in Sources */,
+				8123A9FD666CBB44C02E47D2 /* FullscreenInteractionHarness.swift in Sources */,
+				F546255C9B8B403234097306 /* GoogleAccount.swift in Sources */,
+				567E9983F83A1F784A6E1D27 /* HikaTubeApp.swift in Sources */,
+				1BDCC44AEDF247BD4458105F /* LibraryView.swift in Sources */,
+				BFE8106087AE2179947DE6C1 /* OfflineLibrary.swift in Sources */,
+				8804C8729BA80A37A0593A48 /* OfflineLibraryView.swift in Sources */,
+				E16241DA24CF023873CDAB03 /* OverviewView.swift in Sources */,
+				303A962680D4956CC01CCF79 /* PlaybackAcceptanceView.swift in Sources */,
+				F9CF24B92F0D7A7D6F1D2DB6 /* PlaybackOverlay.swift in Sources */,
+				25061919497836633F8FBA79 /* PlaybackPresentation.swift in Sources */,
+				9E8674FE37EBD3D2153F54CE /* PlaybackReporter.swift in Sources */,
+				3C36D46C454C6179126006A4 /* PlayerFullscreenState.swift in Sources */,
+				B27D6E4E81A99D70B01D0C4F /* PlayerScreen.swift in Sources */,
+				2C3F7B08ECF32B68C0C04056 /* PlayerSession.swift in Sources */,
+				1C6CBDC9326391ACAA258D7F /* QueueDetailView.swift in Sources */,
+				F1DE64FC606104341829F095 /* QueueMenuInteractionHarness.swift in Sources */,
+				B20999413CE58B9EE7ED78F1 /* QueueView.swift in Sources */,
+				497D8370E58222384F3F8E74 /* RootView.swift in Sources */,
+				E53DDE7E4F4EC88EFFC1A39D /* SettingsStore.swift in Sources */,
+				3656BD7DDF91F5EBD4EE3D58 /* SettingsView.swift in Sources */,
+				1643488EA0144088C4F8621D /* VideoDestinationView.swift in Sources */,
+				CF54B75A01DB450ED2FE1574 /* VideoDetailView.swift in Sources */,
+				686F2AFC3D1EC24FC11C1DF4 /* WatchCoordinator.swift in Sources */,
+				F13C7BB2E9834C6257CE0E82 /* WatchView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B945DE59525945CAEBE56C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				983206F92C765503A7D58DD6 /* FullscreenInteractionTests.swift in Sources */,
+				C7B6F7854FA3999DBA1AE0DB /* QueueMenuInteractionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7280A30D5BFBFF573D8C33C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				004560A893B686AFC720D57A /* APIRequestScopeTests.swift in Sources */,
+				17543877F92360D7373BA546 /* BrowseFeedSourceTests.swift in Sources */,
+				66C4B20059E9068BACAC6CF0 /* ChannelCoordinatorTests.swift in Sources */,
+				AE372003DE1DB42E7E417B52 /* ChannelModelsTests.swift in Sources */,
+				96A92502C1D9F321F88B7EF4 /* ChannelSubscriptionScopeTests.swift in Sources */,
+				A78A0FDC1F349D90F53E9E11 /* CommentsTests.swift in Sources */,
+				799A9BE566E5D7FBB52E761A /* FeedPaginationTests.swift in Sources */,
+				8E870E7475159EE8C9EDEAE9 /* FeedPreviewPlaybackTests.swift in Sources */,
+				E7F7DDA21C0A28039028A3C1 /* FeedPreviewSelectionTests.swift in Sources */,
+				284FC8DD402D26EAA29868E0 /* HikaTubeCoreTests.swift in Sources */,
+				FA9EBE03CEB5B53C41539015 /* NativeFullscreenContinuityTests.swift in Sources */,
+				5FD3566D32F797809BD8BA2D /* NativeFullscreenOwnershipTests.swift in Sources */,
+				653816CDCE7A7B460B978D4B /* OfflineDownloadQueueTests.swift in Sources */,
+				2095990401EE5FC8A258D2DD /* OfflineLibraryTests.swift in Sources */,
+				17E90F17854358BE109B86D6 /* OfflineThumbnailTests.swift in Sources */,
+				EF4B946B94F591103D5ABF54 /* OfflineVideoTests.swift in Sources */,
+				69071415EF4E07E4885239AD /* PlaybackDeliveryRetryTests.swift in Sources */,
+				DD439415DC681EE39996CE0B /* PlaybackEndpointJumpTests.swift in Sources */,
+				372DD15D43AF65729AB63277 /* PlaybackPresentationTests.swift in Sources */,
+				E490C206198E0AE459C39CED /* PlaybackQueueTests.swift in Sources */,
+				09A2D83A1289760C315F524F /* PlayerFullscreenStateTests.swift in Sources */,
+				94820E867E17372648CECA34 /* PlayerMinimizeGestureTests.swift in Sources */,
+				4DC83F2D9F744B49B4415F40 /* PlayerSessionTests.swift in Sources */,
+				A82CD98353AD03FF22803076 /* PlaylistSaveScopeTests.swift in Sources */,
+				C07D3DABDDA18AADCCB59FA9 /* PreviewURLTests.swift in Sources */,
+				F0B7AE9B310088FD8DEFBDCB /* PublishedTimeFormatTests.swift in Sources */,
+				9EFF93A8F9CCEDB04DD886C5 /* QueueModelTests.swift in Sources */,
+				67A87F89F09E46F8DFAC24EC /* QueueOrderingTests.swift in Sources */,
+				76414ADBC4FF233B0E6825B0 /* RecommendationFeedTests.swift in Sources */,
+				2FFCB08EE116934F9D5A77FB /* RecommendationPageTests.swift in Sources */,
+				2B82AA254E238657A2B3EBCA /* StreamTicketCacheTests.swift in Sources */,
+				1581982A2B4A244F20153FAE /* SubscriptionFeedSourceTests.swift in Sources */,
+				4ACC2FEF2EFD70425DB22699 /* WatchCoordinatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4542FD2AD65800391FD9B0CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 07223570B82745FC4AA33B4C /* HikaTube */;
+			targetProxy = A5395209D852784AA0DEC158 /* PBXContainerItemProxy */;
+		};
+		FDA4356724D171F84A48255D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 07223570B82745FC4AA33B4C /* HikaTube */;
+			targetProxy = 0C1D21C15AC38AF385DCA94E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E6D126FE362E8CDB1AAA34E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.hikatube.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HikaTube;
+			};
+			name = Release;
+		};
+		3C84D5FC318204DCACF7FA23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.hikatube.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HikaTube;
+			};
+			name = Debug;
+		};
+		3EECB1846A59159B1761E17A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69BF74D5069E30FC07767145 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(HIKATUBE_DEVELOPMENT_TEAM)";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		83E6A271F5BB39CE784E6DDC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.hikatube.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HikaTube.app/HikaTube";
+			};
+			name = Release;
+		};
+		861BA173D21D7E0C3F1302BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 18;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HikaTube/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hikatube.ios;
+				PRODUCT_NAME = HikaTube;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E038241851712CDAFEC416D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 18;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HikaTube/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.hikatube.ios;
+				PRODUCT_NAME = HikaTube;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E587D0615B75EA6CF475536A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69BF74D5069E30FC07767145 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(HIKATUBE_DEVELOPMENT_TEAM)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F4AF21C51730DBF5AB1531BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.hikatube.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HikaTube.app/HikaTube";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		07B601DA8F457D80E34ABD4D /* Build configuration list for PBXNativeTarget "HikaTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E038241851712CDAFEC416D4 /* Debug */,
+				861BA173D21D7E0C3F1302BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		134B59CE5DA96FEA85F94ECB /* Build configuration list for PBXNativeTarget "HikaTubeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C84D5FC318204DCACF7FA23 /* Debug */,
+				0E6D126FE362E8CDB1AAA34E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1F6B4B1C37B33022F35969F4 /* Build configuration list for PBXProject "HikaTube" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E587D0615B75EA6CF475536A /* Debug */,
+				3EECB1846A59159B1761E17A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		58C96DD9968DB5B078AB586B /* Build configuration list for PBXNativeTarget "HikaTubeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4AF21C51730DBF5AB1531BC /* Debug */,
+				83E6A271F5BB39CE784E6DDC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		307072616A39F08ABECB8850 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		918458A550574DBA6D66F028 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		30C5E9E63B3804E4793CAB22 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 918458A550574DBA6D66F028 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		6048BA3241A4C26DE7E9422C /* HikaTubeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikaTubeCore;
+		};
+		D820470B5884736128626A4F /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 918458A550574DBA6D66F028 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		E68668B3C3402BBB6D7C531E /* HikaTubeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HikaTubeCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 89C80F33872B54438319FCA9 /* Project object */;
+}

@@ -1,0 +1,43 @@
+# Use a private copy with a dedicated gateway hostname in place of video.example.org.
+{
+	admin 127.0.0.1:2019
+	log default {
+		level INFO
+		# Error logs can contain full request URLs and headers, too.
+		exclude http.log http.handlers.reverse_proxy
+	}
+	servers {
+		protocols h1 h2
+		timeouts {
+			read_header 10s
+			idle 2m
+		}
+	}
+}
+
+video.example.org {
+	# No access log directive. Signed media URLs and YouTube headers are private.
+	header {
+		-Server
+		Referrer-Policy no-referrer
+		X-Content-Type-Options nosniff
+		Cache-Control no-store
+		Strict-Transport-Security "max-age=31536000"
+	}
+
+	@hikatube path /healthz /readyz /api/v1/*
+	handle @hikatube {
+		reverse_proxy 127.0.0.1:18765 {
+			# HikaTube uses explicit bearer credentials, never browser cookies.
+			header_up -Cookie
+			header_down -Set-Cookie
+			transport http {
+				dial_timeout 5s
+				response_header_timeout 65s
+			}
+		}
+	}
+	handle {
+		respond 404
+	}
+}

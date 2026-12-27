@@ -1,0 +1,10 @@
+<resources>
+    <color name="icon_background">#0C0F14</color>
+    <style name="Theme.HikeTune" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#0B1016</item>
+        <item name="android:colorAccent">#FF938B</item>
+    </style>
+</resources>

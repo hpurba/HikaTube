@@ -1,0 +1,6 @@
+// Copy to Local.xcconfig (ignored by Git). Use an iOS OAuth client for this bundle ID.
+GOOGLE_CLIENT_ID = 1234567890-example.apps.googleusercontent.com
+GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.1234567890-example
+HIKATUBE_DEVELOPMENT_TEAM = YOUR_APPLE_TEAM_ID
+// Nonsecret reachable origin. $() prevents xcconfig treating // as a comment.
+HIKATUBE_DEFAULT_BACKEND_URL = https:/$()/mini.example.ts.net

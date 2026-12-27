@@ -1,0 +1,8 @@
+{
+  "drive_path": "/Volumes/ExternalSSD",
+  "drive_uuid": "REPLACE_WITH_EXTERNAL_DRIVE_UUID",
+  "image_path": "/Volumes/ExternalSSD/HikaTube/HikaTubeStorage.sparsebundle",
+  "mountpoint": "/Volumes/HikaTubeStorage",
+  "volume_uuid": "REPLACE_WITH_APFS_VOLUME_UUID",
+  "storage_id": "REPLACE_WITH_LIBRARY_STORAGE_ID"
+}

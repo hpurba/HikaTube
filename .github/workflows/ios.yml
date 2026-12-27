@@ -1,0 +1,76 @@
+name: iOS
+on:
+  push:
+    paths:
+      - 'ios/**'
+      - 'scripts/ios_simulator_preview.py'
+      - 'scripts/test_ios_simulator_preview.py'
+      - '.github/workflows/ios.yml'
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s scripts -p test_ios_simulator_preview.py
+      - run: brew install xcodegen
+      - run: cd ios && swift test
+      - run: cd ios && xcodegen generate
+      - id: simulator_build
+        run: xcodebuild -project ios/HikaTube.xcodeproj -scheme HikaTube -destination 'generic/platform=iOS Simulator' -derivedDataPath .artifacts/DerivedData CODE_SIGNING_ALLOWED=NO build
+      - id: simulator_preview
+        run: python3 scripts/ios_simulator_preview.py
+      - name: Test native playback and offline library
+        if: ${{ always() && steps.simulator_build.outcome == 'success' && hashFiles('.artifacts/simulator-device-id.txt') != '' }}
+        timeout-minutes: 9
+        run: |
+          hikatube_simulator_id="$(cat .artifacts/simulator-device-id.txt)"
+          xcodebuild -project ios/HikaTube.xcodeproj -scheme HikaTube \
+            -destination "platform=iOS Simulator,id=$hikatube_simulator_id" \
+            -destination-timeout 60 -derivedDataPath .artifacts/DerivedData \
+            -only-testing:HikaTubeTests -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 45 \
+            -maximum-test-execution-time-allowance 60 \
+            -resultBundlePath .artifacts/PlayerSessionTests.xcresult \
+            CODE_SIGNING_ALLOWED=NO test
+      - name: Test fullscreen and Queue menu interactions
+        if: ${{ always() && !cancelled() && steps.simulator_build.outcome == 'success' && steps.simulator_preview.outcome == 'success' }}
+        timeout-minutes: 12
+        run: |
+          hikatube_simulator_id="$(cat .artifacts/simulator-device-id.txt)"
+          xcodebuild -project ios/HikaTube.xcodeproj -scheme HikaTube \
+            -destination "platform=iOS Simulator,id=$hikatube_simulator_id" \
+            -destination-timeout 60 -derivedDataPath .artifacts/DerivedData \
+            -only-testing:HikaTubeUITests -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 120 \
+            -maximum-test-execution-time-allowance 150 \
+            -resultBundlePath .artifacts/QueueMenuTests.xcresult \
+            CODE_SIGNING_ALLOWED=NO test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: HikaTube-simulator
+          path: |
+            .artifacts/HikaTube-simulator.zip
+            .artifacts/ios-first-run.png
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: HikaTube-native-player-tests
+          path: .artifacts/PlayerSessionTests.xcresult
+          if-no-files-found: ignore
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: HikaTube-menu-ui-tests
+          path: .artifacts/QueueMenuTests.xcresult
+          if-no-files-found: ignore
+          retention-days: 14
