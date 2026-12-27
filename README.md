@@ -2,6 +2,8 @@
 
 HikaTube is a self-hosted video library for iPhone, Android, and Android XR. Your Mac prepares videos in the background. Watch **without ads** in the native player, switch to **Picture in Picture**, or save a copy for **offline playback**.
 
+**Variable playback speed.** Choose speeds from **0.5× to 5×** in 0.25× steps, well beyond YouTube’s 2× limit for free accounts. Higher speeds depend on the video and device.
+
 **AI previews** turn a transcript into a short summary. Tap **AI overview** on the watch page to reveal it, spoilers included.
 
 ## HikaTube on iPhone
