@@ -1,15 +1,30 @@
 # HikaTube
 
-HikaTube is a self-hosted video library for iPhone, Android, and Android XR. Your Mac prepares videos in the background so you can stream them at home or save them for a flight.
+HikaTube is a self-hosted video library for iPhone, Android, and Android XR. Your Mac prepares videos in the background. Watch **without ads** in the native player, switch to **Picture in Picture**, or save a copy for **offline playback**.
 
-## Highlights
+**AI previews** turn a transcript into a short summary. Tap **AI overview** on the watch page to reveal it, spoilers included.
 
-- **No ads in the native player.** HikaTube adds no pre-rolls, mid-rolls, or banners to your library.
-- **Picture in Picture.** Keep watching in a floating window on supported devices, or use the mini-player while you browse.
-- **Offline downloads.** Save ready videos to your device and watch without a connection to your Mac.
-- **AI previews.** Reveal a transcript-based summary before you commit to a long video. Spoilers stay hidden until you ask.
-- **A shared queue.** Reorder videos from either device, change playback speed, and autoplay the next ready item.
-- **YouTube browsing.** Search, explore channels, and connect your account for subscriptions and playlists.
+## HikaTube on iPhone
+
+<p align="center">
+  <a href="docs/images/iphone/home.jpg"><img src="docs/images/iphone/home.jpg" alt="Home feed with YouTube search and a three-dot menu beside each video" width="32%"></a>
+  <a href="docs/images/iphone/queue.jpg"><img src="docs/images/iphone/queue.jpg" alt="Queue with Ready and Preparing filters, reorder handles, and the mini-player above the tabs" width="32%"></a>
+  <a href="docs/images/iphone/library.webp"><img src="docs/images/iphone/library.webp" alt="Library in the You tab with Playlists selected and a Downloads shortcut" width="32%"></a>
+</p>
+
+- **Home.** Search YouTube, then tap **••• → Add to queue** beside a video.
+- **Queue.** Drag videos into order or filter by **Ready**. The mini-player stays above the tabs while you browse.
+- **Library.** Browse playlists under **You** or open **Downloads** to watch saved videos offline.
+
+<p align="center">
+  <a href="docs/images/iphone/fullscreen.jpg"><img src="docs/images/iphone/fullscreen.jpg" alt="Landscape player with Picture in Picture and AirPlay at the top left, ten-second skip controls, and a speed control at the bottom right" width="80%"></a>
+  <a href="docs/images/iphone/picture-in-picture.webp"><img src="docs/images/iphone/picture-in-picture.webp" alt="Video floating above the iPhone Home Screen in Picture in Picture" width="17%"></a>
+</p>
+
+- **Ad-free playback.** Skip ten seconds in either direction, change speed with the dial, or stream to a TV with AirPlay.
+- **Picture in Picture.** Tap the overlapping rectangles next to **×** to keep watching while you use another app.
+
+<sub>The Library and Picture in Picture screenshots use AI edits to hide personal details.</sub>
 
 ## Quick start
 
