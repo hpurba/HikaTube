@@ -9,7 +9,7 @@ HikaTube is a self-hosted video library for iPhone, Android, and Android XR. You
 <p align="center">
   <a href="docs/images/iphone/home.jpg"><img src="docs/images/iphone/home.jpg" alt="Home feed with YouTube search and a three-dot menu beside each video" width="32%"></a>
   <a href="docs/images/iphone/queue.jpg"><img src="docs/images/iphone/queue.jpg" alt="Queue with Ready and Preparing filters, reorder handles, and the mini-player above the tabs" width="32%"></a>
-  <a href="docs/images/iphone/library.webp"><img src="docs/images/iphone/library.webp" alt="Library in the You tab with Playlists selected and a Downloads shortcut" width="32%"></a>
+  <a href="docs/images/iphone/library.jpg"><img src="docs/images/iphone/library.jpg" alt="Library in the You tab with Playlists selected and a Downloads shortcut" width="32%"></a>
 </p>
 
 - **Home.** Search YouTube, then tap **••• → Add to queue** beside a video.
@@ -18,13 +18,11 @@ HikaTube is a self-hosted video library for iPhone, Android, and Android XR. You
 
 <p align="center">
   <a href="docs/images/iphone/fullscreen.jpg"><img src="docs/images/iphone/fullscreen.jpg" alt="Landscape player with Picture in Picture and AirPlay at the top left, ten-second skip controls, and a speed control at the bottom right" width="80%"></a>
-  <a href="docs/images/iphone/picture-in-picture.webp"><img src="docs/images/iphone/picture-in-picture.webp" alt="Video floating above the iPhone Home Screen in Picture in Picture" width="17%"></a>
+  <a href="docs/images/iphone/picture-in-picture.jpg"><img src="docs/images/iphone/picture-in-picture.jpg" alt="Video floating above the iPhone Home Screen in Picture in Picture" width="17%"></a>
 </p>
 
 - **Ad-free playback.** Skip ten seconds in either direction, change speed with the dial, or stream to a TV with AirPlay.
 - **Picture in Picture.** Tap the overlapping rectangles next to **×** to keep watching while you use another app.
-
-<sub>The Library and Picture in Picture screenshots use AI edits to hide personal details.</sub>
 
 ## Quick start
 
